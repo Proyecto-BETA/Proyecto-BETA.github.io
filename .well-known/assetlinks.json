@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.proyectobeta.misgastos",
+        "sha256_cert_fingerprints": ["31:4E:E3:23:1B:97:66:21:A6:5B:29:42:9D:B2:1E:06:B0:E2:66:6D:55:6A:68:62:45:0D:99:3E:89:22:60:E8"]
+      }
+    }]
